@@ -3,7 +3,8 @@
   "unitTestsBasePath" : "${PROJECT_HOME}",
   "dataSetsCsvFolder" : "${PROJECT_HOME}/datasets",
   "enforcingExecutionInHome" : true,
-  "parentProjectName" : "default",
+  "autoExportMetadataFilename" : "metadata.json",
+  "parentProjectName" : "ROOT",
   "config" : {
     "variables" : [ ]
   }

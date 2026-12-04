@@ -14,7 +14,7 @@
     <created_user>-</created_user>
     <modified_user>-</modified_user>
     <created_date>2026/02/18 15:59:15.083</created_date>
-    <modified_date>2026/11/26 23:37:21.359</modified_date>
+    <modified_date>2026/12/04 17:25:48.604</modified_date>
     <created_hop_version/>
     <modified_hop_version>2.21.0-SNAPSHOT</modified_hop_version>
   </info>
@@ -31,7 +31,7 @@
     <copies>1</copies>
     <GUI>
       <xloc>176</xloc>
-      <yloc>112</yloc>
+      <yloc>96</yloc>
     </GUI>
     <description/>
     <partitioning>
@@ -46,8 +46,8 @@
     <distribute>Y</distribute>
     <copies>1</copies>
     <GUI>
-      <xloc>640</xloc>
-      <yloc>160</yloc>
+      <xloc>560</xloc>
+      <yloc>96</yloc>
     </GUI>
     <description/>
     <partitioning>

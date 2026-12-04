@@ -1,0 +1,7 @@
+application:
+  nom: MonService
+  version: 1.0
+  actif: true
+  ports:
+    - 8080
+    - 8443
